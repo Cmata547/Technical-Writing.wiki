@@ -2,8 +2,8 @@
 
 - [PM](#project-management-framework)
 - [Section 1: Table](#section-1-table)
-
 # Project Management Framework
+The image below showcases an example of our **PM framework** in place.
 ![image](https://github.com/user-attachments/assets/db25fec7-a415-4c6f-b3e7-a0cc4f0472c6)
 
 ## Section 1: Table
